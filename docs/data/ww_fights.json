@@ -7,13 +7,13 @@
     "ranking_source_name": "UFC.com Rankings",
     "ranking_source_url": "https://www.ufc.com/rankings",
     "rankings_updated_text": null,
-    "latest_resolved_event_date": "2026-11-21",
+    "latest_resolved_event_date": "2026-12-05",
     "fighter_count": 570,
-    "matchup_count": 1400,
-    "bout_count": 1427,
+    "matchup_count": 1402,
+    "bout_count": 1429,
     "supplement_source_url": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard",
     "ufcstats_coverage_through": "2026-05-16",
-    "results_checked_on": "2026-12-05",
+    "results_checked_on": "2026-12-06",
     "title_metadata_through": "2026-05-16"
   },
   "nodes": [
@@ -3461,8 +3461,8 @@
       "id": "442c9011034ae1fd",
       "label": "Ian Machado Garry",
       "group": "Welterweight",
-      "fightCount": 12,
-      "uniqueOpponentCount": 12,
+      "fightCount": 13,
+      "uniqueOpponentCount": 13,
       "isCurrentChampion": false,
       "isCurrentlyRanked": true,
       "currentRank": "1",
@@ -3543,8 +3543,8 @@
       "id": "e803242fb2e41112",
       "label": "Islam Dulatov",
       "group": "Welterweight",
-      "fightCount": 1,
-      "uniqueOpponentCount": 1,
+      "fightCount": 2,
+      "uniqueOpponentCount": 2,
       "isCurrentChampion": false,
       "isCurrentlyRanked": false,
       "currentRank": null,
@@ -3553,7 +3553,8 @@
       "hasTitleFightInDivision": false,
       "countryCode": "DE",
       "countryName": "Germany",
-      "flagEmoji": "\ud83c\udde9\ud83c\uddea"
+      "flagEmoji": "\ud83c\udde9\ud83c\uddea",
+      "espnId": "5212748"
     },
     {
       "id": "275aca31f61ba28c",
@@ -5364,8 +5365,8 @@
       "id": "espn:4867651",
       "label": "Levan Chokheli",
       "group": "Welterweight",
-      "fightCount": 1,
-      "uniqueOpponentCount": 1,
+      "fightCount": 2,
+      "uniqueOpponentCount": 2,
       "isCurrentChampion": false,
       "isCurrentlyRanked": false,
       "currentRank": null,
@@ -8972,8 +8973,8 @@
       "id": "f139d6836efd43dd",
       "label": "Yaroslav Amosov",
       "group": "Welterweight",
-      "fightCount": 2,
-      "uniqueOpponentCount": 2,
+      "fightCount": 3,
+      "uniqueOpponentCount": 3,
       "isCurrentChampion": false,
       "isCurrentlyRanked": true,
       "currentRank": "10",
@@ -8982,7 +8983,8 @@
       "hasTitleFightInDivision": false,
       "countryCode": "UA",
       "countryName": "Ukraine",
-      "flagEmoji": "\ud83c\uddfa\ud83c\udde6"
+      "flagEmoji": "\ud83c\uddfa\ud83c\udde6",
+      "espnId": "4275020"
     },
     {
       "id": "f998f5c102250d6e",
@@ -17190,6 +17192,26 @@
       ]
     },
     {
+      "source": "442c9011034ae1fd",
+      "target": "f139d6836efd43dd",
+      "value": 1,
+      "bouts": [
+        {
+          "eventName": "UFC Fight Night: Adesanya vs Kopylov",
+          "eventDate": "2026-12-05",
+          "resultSummary": "Ian Machado Garry def. Yaroslav Amosov",
+          "method": "KO/TKO \u00b7 Punches",
+          "round": "4",
+          "time": "3:48",
+          "isTitleBout": null,
+          "source": "ESPN",
+          "sourceEventId": "600062700",
+          "sourceBoutId": "401933596",
+          "sourceUrl": "https://www.espn.com/mma/fightcenter/_/id/600062700/league/ufc/fightId/401933596"
+        }
+      ]
+    },
+    {
       "source": "7c6e87729e824ef4",
       "target": "ff6a1f63c254127e",
       "value": 1,
@@ -17250,6 +17272,26 @@
           "round": "2",
           "time": "0:26",
           "isTitleBout": false
+        }
+      ]
+    },
+    {
+      "source": "e803242fb2e41112",
+      "target": "espn:4867651",
+      "value": 1,
+      "bouts": [
+        {
+          "eventName": "UFC Fight Night: Adesanya vs Kopylov",
+          "eventDate": "2026-12-05",
+          "resultSummary": "Levan Chokheli def. Islam Dulatov",
+          "method": "Decision - Split",
+          "round": "3",
+          "time": "5:00",
+          "isTitleBout": null,
+          "source": "ESPN",
+          "sourceEventId": "600062700",
+          "sourceBoutId": "401933598",
+          "sourceUrl": "https://www.espn.com/mma/fightcenter/_/id/600062700/league/ufc/fightId/401933598"
         }
       ]
     },

@@ -7,13 +7,13 @@
     "ranking_source_name": "UFC.com Rankings",
     "ranking_source_url": "https://www.ufc.com/rankings",
     "rankings_updated_text": null,
-    "latest_resolved_event_date": "2026-11-21",
-    "fighter_count": 352,
-    "matchup_count": 799,
-    "bout_count": 815,
+    "latest_resolved_event_date": "2026-12-05",
+    "fighter_count": 353,
+    "matchup_count": 801,
+    "bout_count": 817,
     "supplement_source_url": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard",
     "ufcstats_coverage_through": "2026-05-16",
-    "results_checked_on": "2026-12-05",
+    "results_checked_on": "2026-12-06",
     "title_metadata_through": "2026-05-16"
   },
   "nodes": [
@@ -37,8 +37,8 @@
       "id": "espn:4905308",
       "label": "Abdul Hussein",
       "group": "Bantamweight",
-      "fightCount": 1,
-      "uniqueOpponentCount": 1,
+      "fightCount": 2,
+      "uniqueOpponentCount": 2,
       "isCurrentChampion": false,
       "isCurrentlyRanked": false,
       "currentRank": null,
@@ -2080,8 +2080,8 @@
       "id": "ec3bd30378d63dd1",
       "label": "Hecher Sosa",
       "group": "Bantamweight",
-      "fightCount": 1,
-      "uniqueOpponentCount": 1,
+      "fightCount": 2,
+      "uniqueOpponentCount": 2,
       "isCurrentChampion": false,
       "isCurrentlyRanked": false,
       "currentRank": null,
@@ -2090,7 +2090,8 @@
       "hasTitleFightInDivision": false,
       "countryCode": "ES",
       "countryName": "Spain",
-      "flagEmoji": "\ud83c\uddea\ud83c\uddf8"
+      "flagEmoji": "\ud83c\uddea\ud83c\uddf8",
+      "espnId": "5236383"
     },
     {
       "id": "espn:5401062",
@@ -3808,8 +3809,8 @@
       "id": "espn:5345640",
       "label": "Mehemmedeli Osmanli",
       "group": "Bantamweight",
-      "fightCount": 1,
-      "uniqueOpponentCount": 1,
+      "fightCount": 2,
+      "uniqueOpponentCount": 2,
       "isCurrentChampion": false,
       "isCurrentlyRanked": false,
       "currentRank": null,
@@ -4207,6 +4208,23 @@
       "countryCode": "US",
       "countryName": "United States",
       "flagEmoji": "\ud83c\uddfa\ud83c\uddf8"
+    },
+    {
+      "id": "espn:5445620",
+      "label": "Pavel Andrusca",
+      "group": "Bantamweight",
+      "fightCount": 1,
+      "uniqueOpponentCount": 1,
+      "isCurrentChampion": false,
+      "isCurrentlyRanked": false,
+      "currentRank": null,
+      "isFormerChampion": false,
+      "isFormerTitleChallenger": false,
+      "hasTitleFightInDivision": false,
+      "countryCode": null,
+      "countryName": null,
+      "flagEmoji": null,
+      "espnId": "5445620"
     },
     {
       "id": "6e743a33d56bdaa4",
@@ -10226,6 +10244,26 @@
       ]
     },
     {
+      "source": "ec3bd30378d63dd1",
+      "target": "espn:4905308",
+      "value": 1,
+      "bouts": [
+        {
+          "eventName": "UFC Fight Night: Adesanya vs Kopylov",
+          "eventDate": "2026-12-05",
+          "resultSummary": "Abdul Hussein def. Hecher Sosa",
+          "method": "Decision - Unanimous",
+          "round": "3",
+          "time": "5:00",
+          "isTitleBout": null,
+          "source": "ESPN",
+          "sourceEventId": "600062700",
+          "sourceBoutId": "401933606",
+          "sourceUrl": "https://www.espn.com/mma/fightcenter/_/id/600062700/league/ufc/fightId/401933606"
+        }
+      ]
+    },
+    {
       "source": "01fcef7e3d051722",
       "target": "d8c7c61b176e3994",
       "value": 1,
@@ -13247,6 +13285,26 @@
           "round": "3",
           "time": "4:19",
           "isTitleBout": false
+        }
+      ]
+    },
+    {
+      "source": "espn:5345640",
+      "target": "espn:5445620",
+      "value": 1,
+      "bouts": [
+        {
+          "eventName": "UFC Fight Night: Adesanya vs Kopylov",
+          "eventDate": "2026-12-05",
+          "resultSummary": "Pavel Andrusca def. Mehemmedeli Osmanli",
+          "method": "Decision - Split",
+          "round": "3",
+          "time": "5:00",
+          "isTitleBout": null,
+          "source": "ESPN",
+          "sourceEventId": "600062700",
+          "sourceBoutId": "401933604",
+          "sourceUrl": "https://www.espn.com/mma/fightcenter/_/id/600062700/league/ufc/fightId/401933604"
         }
       ]
     },

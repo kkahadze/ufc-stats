@@ -7,13 +7,13 @@
     "ranking_source_name": "UFC.com Rankings",
     "ranking_source_url": "https://www.ufc.com/rankings",
     "rankings_updated_text": null,
-    "latest_resolved_event_date": "2026-11-21",
+    "latest_resolved_event_date": "2026-12-05",
     "fighter_count": 166,
-    "matchup_count": 421,
-    "bout_count": 439,
+    "matchup_count": 422,
+    "bout_count": 440,
     "supplement_source_url": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard",
     "ufcstats_coverage_through": "2026-05-16",
-    "results_checked_on": "2026-12-05",
+    "results_checked_on": "2026-12-06",
     "title_metadata_through": "2026-05-16"
   },
   "nodes": [
@@ -384,8 +384,8 @@
       "id": "294aa73dbf37d281",
       "label": "Bruno Silva",
       "group": "Flyweight",
-      "fightCount": 11,
-      "uniqueOpponentCount": 11,
+      "fightCount": 12,
+      "uniqueOpponentCount": 12,
       "isCurrentChampion": false,
       "isCurrentlyRanked": true,
       "currentRank": "15",
@@ -1046,8 +1046,8 @@
       "id": "65adf3856c4d9256",
       "label": "Jafel Filho",
       "group": "Flyweight",
-      "fightCount": 5,
-      "uniqueOpponentCount": 5,
+      "fightCount": 6,
+      "uniqueOpponentCount": 6,
       "isCurrentChampion": false,
       "isCurrentlyRanked": false,
       "currentRank": null,
@@ -1056,7 +1056,8 @@
       "hasTitleFightInDivision": false,
       "countryCode": "BR",
       "countryName": "Brazil",
-      "flagEmoji": "\ud83c\udde7\ud83c\uddf7"
+      "flagEmoji": "\ud83c\udde7\ud83c\uddf7",
+      "espnId": "3896934"
     },
     {
       "id": "60a42bf82447c919",
@@ -3787,6 +3788,26 @@
           "round": "3",
           "time": "2:15",
           "isTitleBout": false
+        }
+      ]
+    },
+    {
+      "source": "294aa73dbf37d281",
+      "target": "65adf3856c4d9256",
+      "value": 1,
+      "bouts": [
+        {
+          "eventName": "UFC Fight Night: Adesanya vs Kopylov",
+          "eventDate": "2026-12-05",
+          "resultSummary": "Jafel Filho def. Bruno Silva",
+          "method": "Submission \u00b7 Triangle Choke",
+          "round": "1",
+          "time": "3:23",
+          "isTitleBout": null,
+          "source": "ESPN",
+          "sourceEventId": "600062700",
+          "sourceBoutId": "401933601",
+          "sourceUrl": "https://www.espn.com/mma/fightcenter/_/id/600062700/league/ufc/fightId/401933601"
         }
       ]
     },

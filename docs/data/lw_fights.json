@@ -7,13 +7,13 @@
     "ranking_source_name": "UFC.com Rankings",
     "ranking_source_url": "https://www.ufc.com/rankings",
     "rankings_updated_text": null,
-    "latest_resolved_event_date": "2026-11-21",
-    "fighter_count": 597,
-    "matchup_count": 1477,
-    "bout_count": 1504,
+    "latest_resolved_event_date": "2026-12-05",
+    "fighter_count": 598,
+    "matchup_count": 1479,
+    "bout_count": 1506,
     "supplement_source_url": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard",
     "ufcstats_coverage_through": "2026-05-16",
-    "results_checked_on": "2026-12-05",
+    "results_checked_on": "2026-12-06",
     "title_metadata_through": "2026-05-16"
   },
   "nodes": [
@@ -144,6 +144,23 @@
       "countryCode": "US",
       "countryName": "United States",
       "flagEmoji": "\ud83c\uddfa\ud83c\uddf8"
+    },
+    {
+      "id": "espn:5210077",
+      "label": "Akbar Abdullaev",
+      "group": "Lightweight",
+      "fightCount": 1,
+      "uniqueOpponentCount": 1,
+      "isCurrentChampion": false,
+      "isCurrentlyRanked": false,
+      "currentRank": null,
+      "isFormerChampion": false,
+      "isFormerTitleChallenger": false,
+      "hasTitleFightInDivision": false,
+      "countryCode": null,
+      "countryName": null,
+      "flagEmoji": null,
+      "espnId": "5210077"
     },
     {
       "id": "c136b2a8852da5bd",
@@ -2758,8 +2775,8 @@
       "id": "48a9a128784d53d1",
       "label": "Elves Brener",
       "group": "Lightweight",
-      "fightCount": 6,
-      "uniqueOpponentCount": 6,
+      "fightCount": 7,
+      "uniqueOpponentCount": 7,
       "isCurrentChampion": false,
       "isCurrentlyRanked": false,
       "currentRank": null,
@@ -6077,8 +6094,8 @@
       "id": "480779d7f9a424d3",
       "label": "Mairon Santos",
       "group": "Lightweight",
-      "fightCount": 1,
-      "uniqueOpponentCount": 1,
+      "fightCount": 2,
+      "uniqueOpponentCount": 2,
       "isCurrentChampion": false,
       "isCurrentlyRanked": false,
       "currentRank": null,
@@ -6087,7 +6104,8 @@
       "hasTitleFightInDivision": false,
       "countryCode": "BR",
       "countryName": "Brazil",
-      "flagEmoji": "\ud83c\udde7\ud83c\uddf7"
+      "flagEmoji": "\ud83c\udde7\ud83c\uddf7",
+      "espnId": "4914573"
     },
     {
       "id": "8f4528c10bd34fab",
@@ -6483,8 +6501,8 @@
       "id": "849c5d9979df5357",
       "label": "Mateusz Rebecki",
       "group": "Lightweight",
-      "fightCount": 8,
-      "uniqueOpponentCount": 8,
+      "fightCount": 9,
+      "uniqueOpponentCount": 9,
       "isCurrentChampion": false,
       "isCurrentlyRanked": false,
       "currentRank": null,
@@ -16939,6 +16957,26 @@
     },
     {
       "source": "48a9a128784d53d1",
+      "target": "849c5d9979df5357",
+      "value": 1,
+      "bouts": [
+        {
+          "eventName": "UFC Fight Night: Adesanya vs Kopylov",
+          "eventDate": "2026-12-05",
+          "resultSummary": "Elves Brener def. Mateusz Rebecki",
+          "method": "KO/TKO \u00b7 Punches",
+          "round": "2",
+          "time": "4:01",
+          "isTitleBout": null,
+          "source": "ESPN",
+          "sourceEventId": "600062700",
+          "sourceBoutId": "401936473",
+          "sourceUrl": "https://www.espn.com/mma/fightcenter/_/id/600062700/league/ufc/fightId/401936473"
+        }
+      ]
+    },
+    {
+      "source": "48a9a128784d53d1",
       "target": "bf2c8e01b07d3eb1",
       "value": 1,
       "bouts": [
@@ -25071,6 +25109,26 @@
           "round": "3",
           "time": "5:00",
           "isTitleBout": false
+        }
+      ]
+    },
+    {
+      "source": "480779d7f9a424d3",
+      "target": "espn:5210077",
+      "value": 1,
+      "bouts": [
+        {
+          "eventName": "UFC Fight Night: Adesanya vs Kopylov",
+          "eventDate": "2026-12-05",
+          "resultSummary": "Mairon Santos def. Akbar Abdullaev",
+          "method": "KO/TKO \u00b7 Kick",
+          "round": "2",
+          "time": "0:44",
+          "isTitleBout": null,
+          "source": "ESPN",
+          "sourceEventId": "600062700",
+          "sourceBoutId": "401933599",
+          "sourceUrl": "https://www.espn.com/mma/fightcenter/_/id/600062700/league/ufc/fightId/401933599"
         }
       ]
     },

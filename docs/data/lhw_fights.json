@@ -7,13 +7,13 @@
     "ranking_source_name": "UFC.com Rankings",
     "ranking_source_url": "https://www.ufc.com/rankings",
     "rankings_updated_text": null,
-    "latest_resolved_event_date": "2026-11-21",
-    "fighter_count": 306,
-    "matchup_count": 742,
-    "bout_count": 775,
+    "latest_resolved_event_date": "2026-12-05",
+    "fighter_count": 307,
+    "matchup_count": 744,
+    "bout_count": 777,
     "supplement_source_url": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard",
     "ufcstats_coverage_through": "2026-05-16",
-    "results_checked_on": "2026-12-05",
+    "results_checked_on": "2026-12-06",
     "title_metadata_through": "2026-05-16"
   },
   "nodes": [
@@ -1843,8 +1843,8 @@
       "id": "cd13728ae1151f46",
       "label": "Ion Cutelaba",
       "group": "Light Heavyweight",
-      "fightCount": 21,
-      "uniqueOpponentCount": 20,
+      "fightCount": 22,
+      "uniqueOpponentCount": 21,
       "isCurrentChampion": false,
       "isCurrentlyRanked": false,
       "currentRank": null,
@@ -1887,6 +1887,23 @@
       "countryCode": "HR",
       "countryName": "Croatia",
       "flagEmoji": "\ud83c\udded\ud83c\uddf7"
+    },
+    {
+      "id": "espn:5292007",
+      "label": "Ivan Gnizditskiy",
+      "group": "Light Heavyweight",
+      "fightCount": 1,
+      "uniqueOpponentCount": 1,
+      "isCurrentChampion": false,
+      "isCurrentlyRanked": false,
+      "currentRank": null,
+      "isFormerChampion": false,
+      "isFormerTitleChallenger": false,
+      "hasTitleFightInDivision": false,
+      "countryCode": null,
+      "countryName": null,
+      "flagEmoji": null,
+      "espnId": "5292007"
     },
     {
       "id": "b23fca14c7b79935",
@@ -2958,8 +2975,8 @@
       "id": "espn:5360467",
       "label": "Magomed Tuchalov",
       "group": "Light Heavyweight",
-      "fightCount": 1,
-      "uniqueOpponentCount": 1,
+      "fightCount": 2,
+      "uniqueOpponentCount": 2,
       "isCurrentChampion": false,
       "isCurrentlyRanked": false,
       "currentRank": null,
@@ -4650,8 +4667,8 @@
       "id": "02f484417a6fa69d",
       "label": "Uran Satybaldiev",
       "group": "Light Heavyweight",
-      "fightCount": 1,
-      "uniqueOpponentCount": 1,
+      "fightCount": 2,
+      "uniqueOpponentCount": 2,
       "isCurrentChampion": false,
       "isCurrentlyRanked": false,
       "currentRank": null,
@@ -4660,7 +4677,8 @@
       "hasTitleFightInDivision": false,
       "countryCode": "KG",
       "countryName": "Kyrgyzstan",
-      "flagEmoji": "\ud83c\uddf0\ud83c\uddec"
+      "flagEmoji": "\ud83c\uddf0\ud83c\uddec",
+      "espnId": "5206516"
     },
     {
       "id": "12458872d6afae1b",
@@ -8935,6 +8953,26 @@
           "round": "1",
           "time": "0:38",
           "isTitleBout": false
+        }
+      ]
+    },
+    {
+      "source": "cd13728ae1151f46",
+      "target": "espn:5360467",
+      "value": 1,
+      "bouts": [
+        {
+          "eventName": "UFC Fight Night: Adesanya vs Kopylov",
+          "eventDate": "2026-12-05",
+          "resultSummary": "Magomed Tuchalov def. Ion Cutelaba",
+          "method": "Decision - Split",
+          "round": "3",
+          "time": "5:00",
+          "isTitleBout": null,
+          "source": "ESPN",
+          "sourceEventId": "600062700",
+          "sourceBoutId": "401933600",
+          "sourceUrl": "https://www.espn.com/mma/fightcenter/_/id/600062700/league/ufc/fightId/401933600"
         }
       ]
     },
@@ -16470,6 +16508,26 @@
           "round": "1",
           "time": "2:45",
           "isTitleBout": false
+        }
+      ]
+    },
+    {
+      "source": "02f484417a6fa69d",
+      "target": "espn:5292007",
+      "value": 1,
+      "bouts": [
+        {
+          "eventName": "UFC Fight Night: Adesanya vs Kopylov",
+          "eventDate": "2026-12-05",
+          "resultSummary": "Uran Satybaldiev def. Ivan Gnizditskiy",
+          "method": "KO/TKO \u00b7 Punches",
+          "round": "2",
+          "time": "4:03",
+          "isTitleBout": null,
+          "source": "ESPN",
+          "sourceEventId": "600062700",
+          "sourceBoutId": "401933602",
+          "sourceUrl": "https://www.espn.com/mma/fightcenter/_/id/600062700/league/ufc/fightId/401933602"
         }
       ]
     },

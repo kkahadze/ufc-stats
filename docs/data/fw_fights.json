@@ -7,13 +7,13 @@
     "ranking_source_name": "UFC.com Rankings",
     "ranking_source_url": "https://www.ufc.com/rankings",
     "rankings_updated_text": null,
-    "latest_resolved_event_date": "2026-11-21",
+    "latest_resolved_event_date": "2026-12-05",
     "fighter_count": 410,
-    "matchup_count": 891,
-    "bout_count": 901,
+    "matchup_count": 892,
+    "bout_count": 902,
     "supplement_source_url": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard",
     "ufcstats_coverage_through": "2026-05-16",
-    "results_checked_on": "2026-12-05",
+    "results_checked_on": "2026-12-06",
     "title_metadata_through": "2026-05-16"
   },
   "nodes": [
@@ -2042,8 +2042,8 @@
       "id": "f2f140ce7532e327",
       "label": "Gabriel Santos",
       "group": "Featherweight",
-      "fightCount": 4,
-      "uniqueOpponentCount": 4,
+      "fightCount": 5,
+      "uniqueOpponentCount": 5,
       "isCurrentChampion": false,
       "isCurrentlyRanked": false,
       "currentRank": null,
@@ -2052,7 +2052,8 @@
       "hasTitleFightInDivision": false,
       "countryCode": "BR",
       "countryName": "Brazil",
-      "flagEmoji": "\ud83c\udde7\ud83c\uddf7"
+      "flagEmoji": "\ud83c\udde7\ud83c\uddf7",
+      "espnId": "5109762"
     },
     {
       "id": "1effd880e1f1bb30",
@@ -3921,8 +3922,8 @@
       "id": "b1de86d835638319",
       "label": "Luke Riley",
       "group": "Featherweight",
-      "fightCount": 3,
-      "uniqueOpponentCount": 3,
+      "fightCount": 4,
+      "uniqueOpponentCount": 4,
       "isCurrentChampion": false,
       "isCurrentlyRanked": false,
       "currentRank": null,
@@ -15396,6 +15397,26 @@
           "round": "2",
           "time": "0:30",
           "isTitleBout": false
+        }
+      ]
+    },
+    {
+      "source": "b1de86d835638319",
+      "target": "f2f140ce7532e327",
+      "value": 1,
+      "bouts": [
+        {
+          "eventName": "UFC Fight Night: Adesanya vs Kopylov",
+          "eventDate": "2026-12-05",
+          "resultSummary": "Luke Riley def. Gabriel Santos",
+          "method": "Decision - Unanimous",
+          "round": "3",
+          "time": "5:00",
+          "isTitleBout": null,
+          "source": "ESPN",
+          "sourceEventId": "600062700",
+          "sourceBoutId": "401936244",
+          "sourceUrl": "https://www.espn.com/mma/fightcenter/_/id/600062700/league/ufc/fightId/401936244"
         }
       ]
     },
