@@ -7,13 +7,13 @@
     "ranking_source_name": "UFC.com Rankings",
     "ranking_source_url": "https://www.ufc.com/rankings",
     "rankings_updated_text": null,
-    "latest_resolved_event_date": "2026-12-05",
+    "latest_resolved_event_date": "2026-12-12",
     "fighter_count": 102,
-    "matchup_count": 252,
-    "bout_count": 258,
+    "matchup_count": 253,
+    "bout_count": 259,
     "supplement_source_url": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard",
     "ufcstats_coverage_through": "2026-05-16",
-    "results_checked_on": "2026-12-13",
+    "results_checked_on": "2026-12-14",
     "title_metadata_through": "2026-05-16"
   },
   "nodes": [
@@ -428,8 +428,8 @@
       "id": "e3964ece586e0635",
       "label": "Jacqueline Cavalcanti",
       "group": "Women's Bantamweight",
-      "fightCount": 5,
-      "uniqueOpponentCount": 5,
+      "fightCount": 6,
+      "uniqueOpponentCount": 6,
       "isCurrentChampion": false,
       "isCurrentlyRanked": true,
       "currentRank": "11",
@@ -438,7 +438,8 @@
       "hasTitleFightInDivision": false,
       "countryCode": "PT",
       "countryName": "Portugal",
-      "flagEmoji": "\ud83c\uddf5\ud83c\uddf9"
+      "flagEmoji": "\ud83c\uddf5\ud83c\uddf9",
+      "espnId": "4916251"
     },
     {
       "id": "5c637af9472ae7cc",
@@ -1027,8 +1028,8 @@
       "id": "ca80d72da81d7224",
       "label": "Michelle Montague",
       "group": "Women's Bantamweight",
-      "fightCount": 2,
-      "uniqueOpponentCount": 2,
+      "fightCount": 3,
+      "uniqueOpponentCount": 3,
       "isCurrentChampion": false,
       "isCurrentlyRanked": true,
       "currentRank": "12",
@@ -1037,7 +1038,8 @@
       "hasTitleFightInDivision": false,
       "countryCode": "NZ",
       "countryName": "New Zealand",
-      "flagEmoji": "\ud83c\uddf3\ud83c\uddff"
+      "flagEmoji": "\ud83c\uddf3\ud83c\uddff",
+      "espnId": "4916259"
     },
     {
       "id": "b96619b3acd7d9da",
@@ -4463,6 +4465,26 @@
           "round": "2",
           "time": "3:06",
           "isTitleBout": false
+        }
+      ]
+    },
+    {
+      "source": "ca80d72da81d7224",
+      "target": "e3964ece586e0635",
+      "value": 1,
+      "bouts": [
+        {
+          "eventName": "UFC 335: Oliveira vs. Lopes",
+          "eventDate": "2026-12-12",
+          "resultSummary": "Michelle Montague def. Jacqueline Cavalcanti",
+          "method": "Submission \u00b7 Kimura",
+          "round": "2",
+          "time": "2:20",
+          "isTitleBout": null,
+          "source": "ESPN",
+          "sourceEventId": "600061401",
+          "sourceBoutId": "401936998",
+          "sourceUrl": "https://www.espn.com/mma/fightcenter/_/id/600061401/league/ufc/fightId/401936998"
         }
       ]
     },

@@ -7,13 +7,13 @@
     "ranking_source_name": "UFC.com Rankings",
     "ranking_source_url": "https://www.ufc.com/rankings",
     "rankings_updated_text": null,
-    "latest_resolved_event_date": "2026-12-05",
-    "fighter_count": 166,
-    "matchup_count": 422,
-    "bout_count": 440,
+    "latest_resolved_event_date": "2026-12-12",
+    "fighter_count": 167,
+    "matchup_count": 424,
+    "bout_count": 442,
     "supplement_source_url": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard",
     "ufcstats_coverage_through": "2026-05-16",
-    "results_checked_on": "2026-12-13",
+    "results_checked_on": "2026-12-14",
     "title_metadata_through": "2026-05-16"
   },
   "nodes": [
@@ -350,8 +350,8 @@
       "id": "792be9a24df82ed6",
       "label": "Brandon Moreno",
       "group": "Flyweight",
-      "fightCount": 21,
-      "uniqueOpponentCount": 15,
+      "fightCount": 22,
+      "uniqueOpponentCount": 16,
       "isCurrentChampion": false,
       "isCurrentlyRanked": true,
       "currentRank": "9",
@@ -465,8 +465,8 @@
       "id": "814e5233e2acf2ee",
       "label": "Charles Johnson",
       "group": "Flyweight",
-      "fightCount": 14,
-      "uniqueOpponentCount": 14,
+      "fightCount": 15,
+      "uniqueOpponentCount": 15,
       "isCurrentChampion": false,
       "isCurrentlyRanked": true,
       "currentRank": "14",
@@ -1954,8 +1954,8 @@
       "id": "espn:5399264",
       "label": "Nilson Rojas",
       "group": "Flyweight",
-      "fightCount": 1,
-      "uniqueOpponentCount": 1,
+      "fightCount": 2,
+      "uniqueOpponentCount": 2,
       "isCurrentChampion": false,
       "isCurrentlyRanked": false,
       "currentRank": null,
@@ -2209,6 +2209,23 @@
       "countryCode": "MX",
       "countryName": "Mexico",
       "flagEmoji": "\ud83c\uddf2\ud83c\uddfd"
+    },
+    {
+      "id": "espn:5310567",
+      "label": "Roque Concei\u00e7\u00e3o",
+      "group": "Flyweight",
+      "fightCount": 1,
+      "uniqueOpponentCount": 1,
+      "isCurrentChampion": false,
+      "isCurrentlyRanked": false,
+      "currentRank": null,
+      "isFormerChampion": false,
+      "isFormerTitleChallenger": false,
+      "hasTitleFightInDivision": false,
+      "countryCode": null,
+      "countryName": null,
+      "flagEmoji": null,
+      "espnId": "5310567"
     },
     {
       "id": "20999e27ddd94bda",
@@ -3454,6 +3471,26 @@
           "round": "3",
           "time": "5:00",
           "isTitleBout": false
+        }
+      ]
+    },
+    {
+      "source": "792be9a24df82ed6",
+      "target": "814e5233e2acf2ee",
+      "value": 1,
+      "bouts": [
+        {
+          "eventName": "UFC 335: Oliveira vs. Lopes",
+          "eventDate": "2026-12-12",
+          "resultSummary": "Brandon Moreno def. Charles Johnson",
+          "method": "Decision - Unanimous",
+          "round": "3",
+          "time": "5:00",
+          "isTitleBout": null,
+          "source": "ESPN",
+          "sourceEventId": "600061401",
+          "sourceBoutId": "401913651",
+          "sourceUrl": "https://www.espn.com/mma/fightcenter/_/id/600061401/league/ufc/fightId/401913651"
         }
       ]
     },
@@ -8369,6 +8406,26 @@
           "round": "3",
           "time": "5:00",
           "isTitleBout": false
+        }
+      ]
+    },
+    {
+      "source": "espn:5310567",
+      "target": "espn:5399264",
+      "value": 1,
+      "bouts": [
+        {
+          "eventName": "UFC 335: Oliveira vs. Lopes",
+          "eventDate": "2026-12-12",
+          "resultSummary": "Roque Concei\u00e7\u00e3o def. Nilson Rojas",
+          "method": "Decision - Unanimous",
+          "round": "3",
+          "time": "5:00",
+          "isTitleBout": null,
+          "source": "ESPN",
+          "sourceEventId": "600061401",
+          "sourceBoutId": "401936140",
+          "sourceUrl": "https://www.espn.com/mma/fightcenter/_/id/600061401/league/ufc/fightId/401936140"
         }
       ]
     },

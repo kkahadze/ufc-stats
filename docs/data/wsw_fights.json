@@ -7,13 +7,13 @@
     "ranking_source_name": "UFC.com Rankings",
     "ranking_source_url": "https://www.ufc.com/rankings",
     "rankings_updated_text": null,
-    "latest_resolved_event_date": "2026-12-05",
+    "latest_resolved_event_date": "2026-12-12",
     "fighter_count": 129,
-    "matchup_count": 374,
-    "bout_count": 386,
+    "matchup_count": 375,
+    "bout_count": 387,
     "supplement_source_url": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard",
     "ufcstats_coverage_through": "2026-05-16",
-    "results_checked_on": "2026-12-13",
+    "results_checked_on": "2026-12-14",
     "title_metadata_through": "2026-05-16"
   },
   "nodes": [
@@ -167,8 +167,8 @@
       "id": "f0feeb2192937424",
       "label": "Angela Hill",
       "group": "Women's Strawweight",
-      "fightCount": 29,
-      "uniqueOpponentCount": 27,
+      "fightCount": 30,
+      "uniqueOpponentCount": 28,
       "isCurrentChampion": false,
       "isCurrentlyRanked": true,
       "currentRank": "14",
@@ -1772,8 +1772,8 @@
       "id": "cfbb3edab781dfd2",
       "label": "Shanelle Dyer",
       "group": "Women's Strawweight",
-      "fightCount": 2,
-      "uniqueOpponentCount": 2,
+      "fightCount": 3,
+      "uniqueOpponentCount": 3,
       "isCurrentChampion": false,
       "isCurrentlyRanked": false,
       "currentRank": null,
@@ -6879,6 +6879,26 @@
           "round": "3",
           "time": "5:00",
           "isTitleBout": false
+        }
+      ]
+    },
+    {
+      "source": "cfbb3edab781dfd2",
+      "target": "f0feeb2192937424",
+      "value": 1,
+      "bouts": [
+        {
+          "eventName": "UFC 335: Oliveira vs. Lopes",
+          "eventDate": "2026-12-12",
+          "resultSummary": "Angela Hill def. Shanelle Dyer",
+          "method": "Decision - Unanimous",
+          "round": "3",
+          "time": "5:00",
+          "isTitleBout": null,
+          "source": "ESPN",
+          "sourceEventId": "600061401",
+          "sourceBoutId": "401938971",
+          "sourceUrl": "https://www.espn.com/mma/fightcenter/_/id/600061401/league/ufc/fightId/401938971"
         }
       ]
     },

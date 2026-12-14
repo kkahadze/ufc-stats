@@ -7,13 +7,13 @@
     "ranking_source_name": "UFC.com Rankings",
     "ranking_source_url": "https://www.ufc.com/rankings",
     "rankings_updated_text": null,
-    "latest_resolved_event_date": "2026-12-05",
-    "fighter_count": 307,
-    "matchup_count": 744,
-    "bout_count": 777,
+    "latest_resolved_event_date": "2026-12-12",
+    "fighter_count": 309,
+    "matchup_count": 745,
+    "bout_count": 778,
     "supplement_source_url": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard",
     "ufcstats_coverage_through": "2026-05-16",
-    "results_checked_on": "2026-12-13",
+    "results_checked_on": "2026-12-14",
     "title_metadata_through": "2026-05-16"
   },
   "nodes": [
@@ -794,6 +794,23 @@
       "flagEmoji": "\ud83c\uddfa\ud83c\uddf8"
     },
     {
+      "id": "espn:5282842",
+      "label": "Chris Ewert",
+      "group": "Light Heavyweight",
+      "fightCount": 1,
+      "uniqueOpponentCount": 1,
+      "isCurrentChampion": false,
+      "isCurrentlyRanked": false,
+      "currentRank": null,
+      "isFormerChampion": false,
+      "isFormerTitleChallenger": false,
+      "hasTitleFightInDivision": false,
+      "countryCode": null,
+      "countryName": null,
+      "flagEmoji": null,
+      "espnId": "5282842"
+    },
+    {
       "id": "5bd533d50c8e7b8a",
       "label": "Chris Haseman",
       "group": "Light Heavyweight",
@@ -1017,6 +1034,23 @@
       "countryCode": "ZA",
       "countryName": "South Africa",
       "flagEmoji": "\ud83c\uddff\ud83c\udde6"
+    },
+    {
+      "id": "fdd22e895a70e4a8",
+      "label": "Damian Pinas",
+      "group": "Light Heavyweight",
+      "fightCount": 1,
+      "uniqueOpponentCount": 1,
+      "isCurrentChampion": false,
+      "isCurrentlyRanked": false,
+      "currentRank": null,
+      "isFormerChampion": false,
+      "isFormerTitleChallenger": false,
+      "hasTitleFightInDivision": false,
+      "countryCode": "AW",
+      "countryName": "Aruba",
+      "flagEmoji": "\ud83c\udde6\ud83c\uddfc",
+      "espnId": "5292022"
     },
     {
       "id": "1ccf4e7caff270df",
@@ -6369,6 +6403,26 @@
           "round": "1",
           "time": "2:07",
           "isTitleBout": false
+        }
+      ]
+    },
+    {
+      "source": "espn:5282842",
+      "target": "fdd22e895a70e4a8",
+      "value": 1,
+      "bouts": [
+        {
+          "eventName": "UFC 335: Oliveira vs. Lopes",
+          "eventDate": "2026-12-12",
+          "resultSummary": "Damian Pinas def. Chris Ewert",
+          "method": "KO/TKO \u00b7 Punch",
+          "round": "1",
+          "time": "2:31",
+          "isTitleBout": null,
+          "source": "ESPN",
+          "sourceEventId": "600061401",
+          "sourceBoutId": "401938150",
+          "sourceUrl": "https://www.espn.com/mma/fightcenter/_/id/600061401/league/ufc/fightId/401938150"
         }
       ]
     },

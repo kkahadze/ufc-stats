@@ -7,13 +7,13 @@
     "ranking_source_name": "UFC.com Rankings",
     "ranking_source_url": "https://www.ufc.com/rankings",
     "rankings_updated_text": null,
-    "latest_resolved_event_date": "2026-12-05",
+    "latest_resolved_event_date": "2026-12-12",
     "fighter_count": 353,
-    "matchup_count": 801,
-    "bout_count": 817,
+    "matchup_count": 803,
+    "bout_count": 819,
     "supplement_source_url": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard",
     "ufcstats_coverage_through": "2026-05-16",
-    "results_checked_on": "2026-12-13",
+    "results_checked_on": "2026-12-14",
     "title_metadata_through": "2026-05-16"
   },
   "nodes": [
@@ -1011,8 +1011,8 @@
       "id": "45f0cc9d18f35137",
       "label": "Chris Gutierrez",
       "group": "Bantamweight",
-      "fightCount": 12,
-      "uniqueOpponentCount": 12,
+      "fightCount": 13,
+      "uniqueOpponentCount": 13,
       "isCurrentChampion": false,
       "isCurrentlyRanked": false,
       "currentRank": null,
@@ -1021,7 +1021,8 @@
       "hasTitleFightInDivision": false,
       "countryCode": "US",
       "countryName": "United States",
-      "flagEmoji": "\ud83c\uddfa\ud83c\uddf8"
+      "flagEmoji": "\ud83c\uddfa\ud83c\uddf8",
+      "espnId": "3961293"
     },
     {
       "id": "fc60ecf0671b9489",
@@ -1126,8 +1127,8 @@
       "id": "8e6654e9f0461b8f",
       "label": "Cody Haddon",
       "group": "Bantamweight",
-      "fightCount": 2,
-      "uniqueOpponentCount": 2,
+      "fightCount": 3,
+      "uniqueOpponentCount": 3,
       "isCurrentChampion": false,
       "isCurrentlyRanked": false,
       "currentRank": null,
@@ -1726,8 +1727,8 @@
       "id": "d776b5814f2400b4",
       "label": "Ethyn Ewing",
       "group": "Bantamweight",
-      "fightCount": 1,
-      "uniqueOpponentCount": 1,
+      "fightCount": 2,
+      "uniqueOpponentCount": 2,
       "isCurrentChampion": false,
       "isCurrentlyRanked": false,
       "currentRank": null,
@@ -1736,7 +1737,8 @@
       "hasTitleFightInDivision": false,
       "countryCode": "US",
       "countryName": "United States",
-      "flagEmoji": "\ud83c\uddfa\ud83c\uddf8"
+      "flagEmoji": "\ud83c\uddfa\ud83c\uddf8",
+      "espnId": "4917037"
     },
     {
       "id": "a09ed60aa67a3f67",
@@ -3209,8 +3211,8 @@
       "id": "60425d07ef4b91a7",
       "label": "Kyler Phillips",
       "group": "Bantamweight",
-      "fightCount": 10,
-      "uniqueOpponentCount": 10,
+      "fightCount": 11,
+      "uniqueOpponentCount": 11,
       "isCurrentChampion": false,
       "isCurrentlyRanked": false,
       "currentRank": null,
@@ -3219,7 +3221,8 @@
       "hasTitleFightInDivision": false,
       "countryCode": "US",
       "countryName": "United States",
-      "flagEmoji": "\ud83c\uddfa\ud83c\uddf8"
+      "flagEmoji": "\ud83c\uddfa\ud83c\uddf8",
+      "espnId": "4237015"
     },
     {
       "id": "98aa60cf58071fd6",
@@ -7998,6 +8001,26 @@
     },
     {
       "source": "45f0cc9d18f35137",
+      "target": "8e6654e9f0461b8f",
+      "value": 1,
+      "bouts": [
+        {
+          "eventName": "UFC 335: Oliveira vs. Lopes",
+          "eventDate": "2026-12-12",
+          "resultSummary": "Cody Haddon def. Chris Gutierrez",
+          "method": "Submission \u00b7 Rear Naked Choke",
+          "round": "2",
+          "time": "1:36",
+          "isTitleBout": null,
+          "source": "ESPN",
+          "sourceEventId": "600061401",
+          "sourceBoutId": "401937588",
+          "sourceUrl": "https://www.espn.com/mma/fightcenter/_/id/600061401/league/ufc/fightId/401937588"
+        }
+      ]
+    },
+    {
+      "source": "45f0cc9d18f35137",
       "target": "a09ed60aa67a3f67",
       "value": 1,
       "bouts": [
@@ -12284,6 +12307,26 @@
           "round": "3",
           "time": "5:00",
           "isTitleBout": false
+        }
+      ]
+    },
+    {
+      "source": "60425d07ef4b91a7",
+      "target": "d776b5814f2400b4",
+      "value": 1,
+      "bouts": [
+        {
+          "eventName": "UFC 335: Oliveira vs. Lopes",
+          "eventDate": "2026-12-12",
+          "resultSummary": "Ethyn Ewing def. Kyler Phillips",
+          "method": "Decision - Unanimous",
+          "round": "3",
+          "time": "5:00",
+          "isTitleBout": null,
+          "source": "ESPN",
+          "sourceEventId": "600061401",
+          "sourceBoutId": "401936138",
+          "sourceUrl": "https://www.espn.com/mma/fightcenter/_/id/600061401/league/ufc/fightId/401936138"
         }
       ]
     },
